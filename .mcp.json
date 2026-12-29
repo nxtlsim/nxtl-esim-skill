@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nxtl-esim": {
+      "type": "http",
+      "url": "https://nxtlsim.com/wp-json/nxtl-ai/v1/mcp"
+    }
+  }
+}

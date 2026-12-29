@@ -1,0 +1,19 @@
+{
+  "name": "nxtl-esim",
+  "version": "1.0.0",
+  "description": "Check travel eSIM data rates across 180+ countries, estimate trip mobile data, verify phone eSIM compatibility, and inspect connected NXTL account usage.",
+  "author": {
+    "name": "NXTL eSIM",
+    "url": "https://nxtlsim.com"
+  },
+  "homepage": "https://nxtlsim.com/mcp/",
+  "repository": "https://github.com/nxtlsim/nxtl-esim-skill",
+  "license": "MIT",
+  "keywords": [
+    "esim",
+    "travel",
+    "roaming",
+    "mobile-data",
+    "mcp"
+  ]
+}
